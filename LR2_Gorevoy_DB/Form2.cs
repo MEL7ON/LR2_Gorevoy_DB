@@ -85,7 +85,7 @@ namespace LR2_Gorevoy_DB
             NMotorbike.Mileage = Convert.ToInt32(textBox5.Text);
             NMotorbike.Picture = $@"{FLplus1()}{Path.GetExtension(Pic_Name)}";
 
-            File.Copy(Pic_Name, $@"Pictures\{FLplus1()}{Path.GetExtension(Pic_Name)}");
+            File.Copy(Pic_Name, $@"Pictures\{FLplus1()}{Path.GetExtension(Pic_Name)}"); // Горевой 46ИС
 
             try
             {
